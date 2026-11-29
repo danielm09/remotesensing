@@ -1,4 +1,4 @@
-# Lab 3 (Class 6)
+# Lab 3
 
 ## Lab Overview
 

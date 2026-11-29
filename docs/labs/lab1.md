@@ -1,4 +1,4 @@
-# Lab 1 (Class 3)
+# Lab 1
 
 ## Lab Overview
 

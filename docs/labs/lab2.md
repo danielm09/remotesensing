@@ -1,4 +1,4 @@
-# Lab 2 (Class 5)
+# Lab 2
 
 ## Lab Overview
 

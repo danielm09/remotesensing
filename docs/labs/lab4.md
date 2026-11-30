@@ -24,7 +24,7 @@ Using the folder structure used so far, create a *New Project* named `Lab_4` ins
 
 ## Download Materials
 
-- Download the [Lab_4 materials](XXXXX)
+- Download the [Lab_4 materials](https://liveeduisegiunl-my.sharepoint.com/:f:/g/personal/dmoraes_novaims_unl_pt/IgCAGsj0dGYkQJKiz9nlc9yaAWF_tk5hRFcpK4lFdXL3gx8?e=m6kQLl)
 - Copy the materials to the `Lab_4` folder
 
 
@@ -34,7 +34,9 @@ Using the folder structure used so far, create a *New Project* named `Lab_4` ins
 
 In the previous Lab, the Random Forest classifier was used to create a land cover map of the study area. Such map is going to be used as the baseline for this Lab.
 
-Start by loading the `Map_RF_Baseline.tif` on ArcGIS.
+1. Start by loading the `Map_RF_Baseline.tif` on ArcGIS.
+
+2. Also load both `training_set_stratified` and `test_set_stratified` shapefiles
 
 
 ### Accuracy Assessment
@@ -68,16 +70,19 @@ In addition, when using a pre-trained backbone, the input image channel order mu
     $$z = \frac{x - \mu}{\sigma}$$
     
 
-1. Under the ==Lab4_Toolbox=={.blue}, open the ==Standardize Composite Lab4=={.blue} tool.
+1. Open the `Composite_Baseline.tif` on ArcGIS.
 
-2. Run the tool with the following inputs
+2. Under the ==Lab4_Toolbox=={.blue}, open the ==Standardize Composite Lab4=={.blue} tool.
+
+3. Run the tool with the following inputs
     - *Raster Dataset*: `Composite_Baseline.tif`
+    - *Output Standardized Composite*: `Composite_std`
     - *Bands*: Click on the *Add Many* arrow and add all 4 bands. Then, order the bands as in:
         - 3
         - 2
         - 1
         - 4
-    - *Output Standardized Composite*: `Composite_std`
+    
 
 The composite will be created and added to the map. Note that it exhibits a true color visualization without the need to change symbology, since now the RBG bands are assigned to the correct RBG channels.
 
@@ -85,7 +90,11 @@ The composite will be created and added to the map. Note that it exhibits a true
 
 In addition to standardization, Deep Learning models require tranining data in a different format than other models such as Random Forest.
 
-For pixel-level classification (i.e. segmentation) with Deep Learning, training data should be provided as **image chips**. Image chips should contain the pixel values (classification features) and the class labels.
+For pixel-level classification (i.e. segmentation) with Deep Learning, training data should be provided as **image chips** (e.g. 32 x 32, 64 x 64). Image chips should contain the pixel values (classification features) and the class labels.
+
+
+![Image Chips](assets/lab4/image_chips.svg)
+
 
 To export training data for Deep Learning on ArcGIS, follow the steps below.
 
@@ -93,7 +102,7 @@ To export training data for Deep Learning on ArcGIS, follow the steps below.
 
 2. Use the following settings:
     - *Input Raster*: `Composite_std`
-    - *Output Folder*: Create a new folder called `training_chips`; select this folder
+    - *Output Folder*: Create a new folder named `training_chips`; select this folder
     - *Input Feature Class Or Classified Raster Or Table*: `train_set_stratified`
     - *Class Value Field*: `classvalue`
     - *Image Format*: `TIFF format`
@@ -140,11 +149,11 @@ With the training completed, the model can be used to make predictions and creat
 
 2. Use the inputs below:
     - *Input Raster*: `Composite_std`
-    - *Model Definition*: select the `model.emd` file under the `model` folder
+    - *Model Definition*: select the `model.emd` file inside the `model` folder
 
 3. Press *Run* to create the map.
 
-!!! question "Inspect the map. Does it look good? How does it compare to Random Forest's?"
+!!! question "Inspect the map. Does it look good? Conduct an accuracy assessment. How does it compare to Random Forest?"
 
 
 Although deep learning often outperforms traditional classifiers like Random Forest, finding an effective architecture and hyperparameter setup can take substantial effort and a huge amount of experimentation.
@@ -178,7 +187,7 @@ In this part of the Lab, Geospatial Embeddings will be used as features for a la
     - *Output Multiband Raster*: `ae_pca3`
     - *Number of Principal Components*: `3`
 
-4. Use the `ae_pca3` image as input to a Random Forest classification
+4. Use the `ae_pca3` image as input to a Random Forest classification.
 
 5. Inspect the resulting map and evaluate the accuracy of the classification. Compare it with the RF Baseline and DL model.
 

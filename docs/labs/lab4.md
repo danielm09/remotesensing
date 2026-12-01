@@ -77,11 +77,7 @@ In addition, when using a pre-trained backbone, the input image channel order mu
 3. Run the tool with the following inputs
     - *Raster Dataset*: `Composite_Baseline.tif`
     - *Output Standardized Composite*: `Composite_std`
-    - *Bands*: Click on the *Add Many* arrow and add all 4 bands. Then, order the bands as in:
-        - 3
-        - 2
-        - 1
-        - 4
+    - *Bands*: `3 2 1 4` (red-green-blue-nir)
     
 
 The composite will be created and added to the map. Note that it exhibits a true color visualization without the need to change symbology, since now the RBG bands are assigned to the correct RBG channels.

@@ -85,7 +85,7 @@ The CCDC algorithm works by fitting a harmonic regression to a time series of ob
 
     Check the script in the GEE Code Editor available below.
 
-    [![Gee_js](assets/lab5/gee_code_editor_logo.png){ width="18"} Time Series](https://code.earthengine.google.com/01de65c93f0a5821ec76b25a931fafdd)
+    [![Gee_js](assets/lab5/gee_code_editor_logo.png){ width="18"} CCDC](https://code.earthengine.google.com/01de65c93f0a5821ec76b25a931fafdd)
 
 
 ## Explore CCDC Further

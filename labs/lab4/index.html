@@ -1,0 +1,1375 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://example.com/labs/lab4/">
+      
+      
+        <link rel="prev" href="../lab3/">
+      
+      
+        <link rel="next" href="../lab5/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Lab 4 - Remote Sensing Lab</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="light-green">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#lab-4" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Remote Sensing Lab" class="md-header__button md-logo" aria-label="Remote Sensing Lab" data-md-component="logo">
+      
+  <img src="../../assets/icon_rs.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Remote Sensing Lab
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Lab 4
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="light-green" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="green" data-md-color-accent="light-green" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Remote Sensing Lab" class="md-nav__button md-logo" aria-label="Remote Sensing Lab" data-md-component="logo">
+      
+  <img src="../../assets/icon_rs.png" alt="logo">
+
+    </a>
+    Remote Sensing Lab
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Software
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Software
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/arcgispro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install ArcGIS Pro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/qgis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install QGIS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../software/python/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data/CDSE_account/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CDSE: Create account
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data/CDSE_browser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CDSE: Download images
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exercises
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Exercises
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#lab-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-arcgis-pro-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create ArcGIS Pro Project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#download-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Download Materials
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-random-forest-baseline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create Random Forest Baseline
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Create Random Forest Baseline">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#accuracy-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accuracy Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deep-learning-training-and-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deep Learning: Training and Classification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Deep Learning: Training and Classification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reorder-bands-and-standardize-pixel-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reorder Bands and Standardize Pixel Values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-training-data-for-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export Training Data for Deep Learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#train-deep-learning-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Train Deep Learning Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#classify-pixels-using-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classify Pixels Using Deep Learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classification-with-geospatial-embeddings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classification with Geospatial Embeddings
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#lab-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-arcgis-pro-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create ArcGIS Pro Project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#download-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Download Materials
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-random-forest-baseline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create Random Forest Baseline
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Create Random Forest Baseline">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#accuracy-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Accuracy Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deep-learning-training-and-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deep Learning: Training and Classification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Deep Learning: Training and Classification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reorder-bands-and-standardize-pixel-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reorder Bands and Standardize Pixel Values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-training-data-for-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export Training Data for Deep Learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#train-deep-learning-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Train Deep Learning Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#classify-pixels-using-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classify Pixels Using Deep Learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classification-with-geospatial-embeddings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classification with Geospatial Embeddings
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../lab1/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Exercises
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="lab-4">Lab 4</h1>
+<h2 id="lab-overview">Lab Overview</h2>
+<p>In this Lab, we will continue to explore the land cover classification of our study area. This time, using a Deep Learning model and Geospatial Embeddings.</p>
+<p>This practical session is divided into 3 parts:</p>
+<ul>
+<li><strong>Part 1</strong>: Create Random Forest Baseline</li>
+<li><strong>Part 2</strong>: Deep Learning: Training and Classification</li>
+<li><strong>Part 3</strong>: Classification with Geospatial Embeddings</li>
+</ul>
+<h2 id="requirements">Requirements</h2>
+<p>Deep Learning frameworks installed on ArcGIS Pro.</p>
+<p>Installation instructions available <a href="https://github.com/Esri/deep-learning-frameworks">here</a>.</p>
+<hr>
+<h2 id="create-arcgis-pro-project">Create ArcGIS Pro Project</h2>
+<p>Using the folder structure used so far, create a <em>New Project</em> named <code>Lab_4</code> inside the <code>RemoteSensing</code> folder.</p>
+<h2 id="download-materials">Download Materials</h2>
+<ul>
+<li>Download the <a href="https://liveeduisegiunl-my.sharepoint.com/:f:/g/personal/dmoraes_novaims_unl_pt/IgCAGsj0dGYkQJKiz9nlc9yaAWF_tk5hRFcpK4lFdXL3gx8?e=m6kQLl">Lab_4 materials</a></li>
+<li>Copy the materials to the <code>Lab_4</code> folder</li>
+</ul>
+<hr>
+<h2 id="create-random-forest-baseline">Create Random Forest Baseline</h2>
+<p>In the previous Lab, the Random Forest classifier was used to create a land cover map of the study area. Such map is going to be used as the baseline for this Lab.</p>
+<ol>
+<li>
+<p>Start by loading the <code>Map_RF_Baseline.tif</code> on ArcGIS.</p>
+</li>
+<li>
+<p>Also load both <code>training_set_stratified</code> and <code>test_set_stratified</code> shapefiles</p>
+</li>
+</ol>
+<h3 id="accuracy-assessment">Accuracy Assessment</h3>
+<p>Compute the accuracy of the Random Forest baseline classification.</p>
+<ol>
+<li>
+<p>Run the <mark class="blue">Compute Accuracy For Pixel Classification</mark> tool with the following inputs/settings:</p>
+<ul>
+<li><em>Input Raster</em>: <code>Map_RF_Baseline.tif</code></li>
+<li><em>Ground Truth Data</em>: <code>test_set_stratified</code></li>
+<li><em>Output Confusion Matrix</em>: <code>CM_RF_Baseline</code></li>
+<li><em>Number of Random Points</em>: <code>1,000</code></li>
+<li>Run the tool</li>
+</ul>
+</li>
+<li>
+<p>Inspect the confusion matrix under <em>Standalone Tables</em>.</p>
+</li>
+</ol>
+<h2 id="deep-learning-training-and-classification">Deep Learning: Training and Classification</h2>
+<h3 id="reorder-bands-and-standardize-pixel-values">Reorder Bands and Standardize Pixel Values</h3>
+<p>Neural networks work best with standardized inputs, so large-magnitude features don't skew learning and gradients stay balanced for faster training.</p>
+<p>In addition, when using a pre-trained backbone, the input image channel order must match the channel order used during pre-training. In this Lab, a ResNet backbone is going to be used. Since it expects the inputs channels as Red (1), Green (2), Blue (3), the composite bands should be reordered.</p>
+<details class="note">
+<summary>About standardization</summary>
+<p>Standardization rescales each spectral band so it has a mean of zero and a standard deviation of one, putting bands with different radiometric ranges on a common scale without changing their distribution shape.</p>
+<p>For any pixel value <span class="arithmatex">\(x\)</span> in a band with scene mean <span class="arithmatex">\(\mu\)</span> and standard deviation <span class="arithmatex">\(\sigma\)</span>, the standardized value is:</p>
+<div class="arithmatex">\[z = \frac{x - \mu}{\sigma}\]</div>
+</details>
+<ol>
+<li>
+<p>Open the <code>Composite_Baseline.tif</code> on ArcGIS.</p>
+</li>
+<li>
+<p>Under the <mark class="blue">Lab4_Toolbox</mark>, open the <mark class="blue">Standardize Composite Lab4</mark> tool.</p>
+</li>
+<li>
+<p>Run the tool with the following inputs</p>
+<ul>
+<li><em>Raster Dataset</em>: <code>Composite_Baseline.tif</code></li>
+<li><em>Output Standardized Composite</em>: <code>Composite_std</code></li>
+<li><em>Bands</em>: <code>3 2 1 4</code> (red-green-blue-nir)</li>
+</ul>
+</li>
+</ol>
+<p>The composite will be created and added to the map. Note that it exhibits a true color visualization without the need to change symbology, since now the RBG bands are assigned to the correct RBG channels.</p>
+<h3 id="export-training-data-for-deep-learning">Export Training Data for Deep Learning</h3>
+<p>In addition to standardization, Deep Learning models require tranining data in a different format than other models such as Random Forest.</p>
+<p>For pixel-level classification (i.e. segmentation) with Deep Learning, training data should be provided as <strong>image chips</strong> (e.g. 32 x 32, 64 x 64). Image chips should contain the pixel values (classification features) and the class labels.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/lab4/image_chips.svg" data-title="Image Chips" data-desc-position="bottom"><img alt="Image Chips" src="../assets/lab4/image_chips.svg"></a></p>
+<p>To export training data for Deep Learning on ArcGIS, follow the steps below.</p>
+<ol>
+<li>
+<p>Search for and open the <mark class="blue">Export Training Data for Deep Learning</mark> tool.</p>
+</li>
+<li>
+<p>Use the following settings:</p>
+<ul>
+<li><em>Input Raster</em>: <code>Composite_std</code></li>
+<li><em>Output Folder</em>: Create a new folder named <code>training_chips</code>; select this folder</li>
+<li><em>Input Feature Class Or Classified Raster Or Table</em>: <code>train_set_stratified</code></li>
+<li><em>Class Value Field</em>: <code>classvalue</code></li>
+<li><em>Image Format</em>: <code>TIFF format</code></li>
+<li><em>Tile Size X</em>: <code>64</code></li>
+<li><em>Tile Size Y</em>: <code>64</code></li>
+<li><em>Stride X</em>: <code>64</code></li>
+<li><em>Stride Y</em>: <code>64</code></li>
+<li><em>Metadata Format</em>: <code>Classified Tiles</code></li>
+</ul>
+</li>
+<li>
+<p>Run the tool.</p>
+</li>
+</ol>
+<p>After completion, two folders will be created: <strong>images</strong>, containing the chips with classification features (bands), and <strong>labels</strong> containing the chips with the class labels.</p>
+<h3 id="train-deep-learning-model">Train Deep Learning Model</h3>
+<p>In this section, the training data exported above will be used to train a deep learning model.</p>
+<ol>
+<li>
+<p>Search for and open the <mark class="blue">Train Deep Learning Model</mark> tool.</p>
+</li>
+<li>
+<p>Use the settings below:</p>
+<ul>
+<li><em>Input Training Data</em>: select the <code>training_chips</code> folder</li>
+<li><em>Output Folder</em>: create a folder named <code>model</code> and select it</li>
+<li><em>Max Epochs</em>: <code>20</code></li>
+<li><em>Model Type</em>: <code>U-Net</code></li>
+<li><em>Model Arguments</em>:<ul>
+<li><em>ignore_classes</em>: <code>0</code> </li>
+</ul>
+</li>
+<li><em>Advanced</em><ul>
+<li><em>Backbone Model</em>: <code>ResNet-18</code></li>
+<li><em>Stop when model stops improving</em>: <code>Unchecked</code></li>
+<li><em>Freeze Model</em>: <code>Unchecked</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>Click on <em>Run</em> to start the training.</p>
+</li>
+</ol>
+<p>The progress bar will show the training epochs. When the training has finished, inspect the <code>model</code> folder to see the model metrics.</p>
+<div class="admonition info">
+<p class="admonition-title">Training Deep Learning models is faster on a GPU.</p>
+</div>
+<h3 id="classify-pixels-using-deep-learning">Classify Pixels Using Deep Learning</h3>
+<p>With the training completed, the model can be used to make predictions and create the classification map.</p>
+<ol>
+<li>
+<p>Search for and open the <mark class="blue">Classify Pixels Using Deep Learning</mark> tool.</p>
+</li>
+<li>
+<p>Use the inputs below:</p>
+<ul>
+<li><em>Input Raster</em>: <code>Composite_std</code></li>
+<li><em>Model Definition</em>: select the <code>model.emd</code> file inside the <code>model</code> folder</li>
+</ul>
+</li>
+<li>
+<p>Press <em>Run</em> to create the map.</p>
+</li>
+</ol>
+<div class="admonition question">
+<p class="admonition-title">Inspect the map. Does it look good? Conduct an accuracy assessment. How does it compare to Random Forest?</p>
+</div>
+<p>Although deep learning often outperforms traditional classifiers like Random Forest, finding an effective architecture and hyperparameter setup can take substantial effort and a huge amount of experimentation.</p>
+<h2 id="classification-with-geospatial-embeddings">Classification with Geospatial Embeddings</h2>
+<p>Geospatial embeddings compress satellite imagery, coordinates, and other geographic data into dense numerical vectors that capture the physical and spatial characteristics of a location. By placing nearby or functionally similar places close together in vector space, these representations give downstream models rich spatial context for tasks such as segmentation, object detection, and change detection.</p>
+<figure>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/lab4/alphaearth_diagram.png" data-title="Alpha Earth Embeddings" data-desc-position="bottom"><img alt="Alpha Earth Embeddings" src="../assets/lab4/alphaearth_diagram.png"></a></p>
+<figcaption>
+<p>Alpha Earth Embeddings, by Google. </p>
+</figcaption>
+</figure>
+<p>In this part of the Lab, Geospatial Embeddings will be used as features for a land cover classification with Random Forest.</p>
+<ol>
+<li>
+<p>Load the <code>alphaearth_embeddings_2025.tif</code> into ArcGIS.</p>
+</li>
+<li>
+<p>Inspect the image. AlphaEarth Embeddings have 64 dimensions. By default, ArcGIS will display a color composite with the first 3 dimensions.</p>
+</li>
+<li>
+<p>Use the <mark class="blue">Principal Components</mark> tool to perform dimensionality reduction, transforming the AE Embeddings into 3 features.</p>
+<details class="note">
+<summary>Principal Components Analysis (PCA)</summary>
+<p>PCA is a technique that projects high-dimensional data onto perpendicular directions of maximum variation. This removes feature redundancy and simplifies datasets while retaining their core structure.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/lab4/pca.svg" data-title="PCA" data-desc-position="bottom"><img alt="PCA" src="../assets/lab4/pca.svg"></a></p>
+</details>
+<ul>
+<li><em>Input Raster Bands</em>: <code>alphaearth_embeddings_2025.tif</code></li>
+<li><em>Output Multiband Raster</em>: <code>ae_pca3</code></li>
+<li><em>Number of Principal Components</em>: <code>3</code></li>
+</ul>
+</li>
+<li>
+<p>Use the <code>ae_pca3</code> image as input to a Random Forest classification.</p>
+</li>
+<li>
+<p>Inspect the resulting map and evaluate the accuracy of the classification. Compare it with the RF Baseline and DL model.</p>
+</li>
+</ol>
+<p><br><br></p>
+<p><img alt="🏁" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f3c1.svg" title=":checkered_flag:"> <mark class="green">Congratulations, you reached the end of Lab 4.</mark></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.instant", "content.code.copy", "toc.follow", "navigation.top", "content.code.copy", "content.tabs.link", "navigation.path"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
